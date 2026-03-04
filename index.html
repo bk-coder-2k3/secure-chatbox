@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Secure Chat Box</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Login Box -->
+    <div id="loginBox">
+        <h2>Secure Chat Login</h2>
+
+        <input type="text" id="username" placeholder="Enter username">
+
+        <button onclick="login()">Login</button>
+    </div>
+
+    <!-- Chat Box -->
+    <div id="chatBox" style="display:none;">
+
+        <div class="header">
+            <h3>Secure Chat</h3>
+            <button onclick="logout()">Logout</button>
+        </div>
+
+        <div id="messages"></div>
+
+        <div class="inputBox">
+            <input type="text" id="messageInput" placeholder="Type message">
+            <button onclick="sendMessage()">Send</button>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
